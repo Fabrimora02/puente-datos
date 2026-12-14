@@ -1,1678 +1,1678 @@
 {
-  "generado_utc": "2026-12-13T05:36:46.622431+00:00",
+  "generado_utc": "2026-12-14T09:56:23.930915+00:00",
   "n_activos_con_fecha": 418,
   "eventos": {
     "SM": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "CVE": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "EXC": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "GPRE": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "AAL.L": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "MMM": {
       "proxima_fecha": "2027-01-19",
-      "dias_restantes": 37
+      "dias_restantes": 36
     },
     "ABT": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "ACN": {
       "proxima_fecha": "2026-12-17",
-      "dias_restantes": 4
+      "dias_restantes": 3
     },
     "AES": {
       "proxima_fecha": "2027-03-01",
-      "dias_restantes": 78
+      "dias_restantes": 77
     },
     "AFL": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "A": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "ABNB": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "AKAM": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "ALB": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "ALGN": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "ALLE": {
       "proxima_fecha": "2027-02-16",
-      "dias_restantes": 65
+      "dias_restantes": 64
     },
     "LNT": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "MO": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "AMCR": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "AEE": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "AEP": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "AIG": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "AMT": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "AWK": {
       "proxima_fecha": "2027-02-17",
-      "dias_restantes": 66
+      "dias_restantes": 65
     },
     "APH": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "APA": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "APO": {
       "proxima_fecha": "2027-02-08",
-      "dias_restantes": 57
+      "dias_restantes": 56
     },
     "ACGL": {
       "proxima_fecha": "2027-02-08",
-      "dias_restantes": 57
+      "dias_restantes": 56
     },
     "ADM": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "ARES": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "ANET": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "T": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "ATO": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "AVB": {
       "proxima_fecha": "2026-10-28",
-      "dias_restantes": -46
+      "dias_restantes": -47
     },
     "AVY": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "BKR": {
       "proxima_fecha": "2027-01-25",
-      "dias_restantes": 43
+      "dias_restantes": 42
     },
     "BALL": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "BAC": {
       "proxima_fecha": "2027-01-15",
-      "dias_restantes": 33
+      "dias_restantes": 32
     },
     "BAX": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "BDX": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "BBY": {
       "proxima_fecha": "2027-03-02",
-      "dias_restantes": 79
+      "dias_restantes": 78
     },
     "TECH": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "BX": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "XYZ": {
       "proxima_fecha": "2027-03-01",
-      "dias_restantes": 78
+      "dias_restantes": 77
     },
     "BNY": {
       "proxima_fecha": "2027-01-15",
-      "dias_restantes": 33
+      "dias_restantes": 32
     },
     "BSX": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "BMY": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "BR": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "BRO": {
       "proxima_fecha": "2027-01-25",
-      "dias_restantes": 43
+      "dias_restantes": 42
     },
     "BG": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "BXP": {
       "proxima_fecha": "2027-01-26",
-      "dias_restantes": 44
+      "dias_restantes": 43
     },
     "CHRW": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "CPT": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "CCL": {
       "proxima_fecha": "2026-12-18",
-      "dias_restantes": 5
+      "dias_restantes": 4
     },
     "CARR": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "CVNA": {
       "proxima_fecha": "2027-02-17",
-      "dias_restantes": 66
+      "dias_restantes": 65
     },
     "CBRE": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "CDW": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "CNC": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "CNP": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "CF": {
       "proxima_fecha": "2027-02-17",
-      "dias_restantes": 66
+      "dias_restantes": 65
     },
     "SCHW": {
       "proxima_fecha": "2027-01-21",
-      "dias_restantes": 39
+      "dias_restantes": 38
     },
     "CHTR": {
       "proxima_fecha": "2027-01-29",
-      "dias_restantes": 47
+      "dias_restantes": 46
     },
     "CVX": {
       "proxima_fecha": "2027-01-29",
-      "dias_restantes": 47
+      "dias_restantes": 46
     },
     "CMG": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "CHD": {
       "proxima_fecha": "2027-01-29",
-      "dias_restantes": 47
+      "dias_restantes": 46
     },
     "CINF": {
       "proxima_fecha": "2027-02-08",
-      "dias_restantes": 57
+      "dias_restantes": 56
     },
     "CSCO": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "C": {
       "proxima_fecha": "2027-01-14",
-      "dias_restantes": 32
+      "dias_restantes": 31
     },
     "CFG": {
       "proxima_fecha": "2027-01-15",
-      "dias_restantes": 33
+      "dias_restantes": 32
     },
     "CLX": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "CMS": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "KO": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "CTSH": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "COIN": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "CL": {
       "proxima_fecha": "2027-01-29",
-      "dias_restantes": 47
+      "dias_restantes": 46
     },
     "CMCSA": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "COP": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "ED": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "STZ": {
       "proxima_fecha": "2027-01-06",
-      "dias_restantes": 24
+      "dias_restantes": 23
     },
     "COO": {
       "proxima_fecha": "2027-03-11",
-      "dias_restantes": 88
+      "dias_restantes": 87
     },
     "CPRT": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "GLW": {
       "proxima_fecha": "2027-01-26",
-      "dias_restantes": 44
+      "dias_restantes": 43
     },
     "CTVA": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "CSGP": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "CRH": {
       "proxima_fecha": "2027-02-17",
-      "dias_restantes": 66
+      "dias_restantes": 65
     },
     "CCI": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "CSX": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "CVS": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "DVA": {
       "proxima_fecha": "2027-02-01",
-      "dias_restantes": 50
+      "dias_restantes": 49
     },
     "DECK": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "DAL": {
       "proxima_fecha": "2027-01-13",
-      "dias_restantes": 31
+      "dias_restantes": 30
     },
     "DVN": {
       "proxima_fecha": "2027-02-16",
-      "dias_restantes": 65
+      "dias_restantes": 64
     },
     "DXCM": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "FANG": {
       "proxima_fecha": "2027-02-22",
-      "dias_restantes": 71
+      "dias_restantes": 70
     },
     "DLR": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "DG": {
       "proxima_fecha": "2027-03-11",
-      "dias_restantes": 88
+      "dias_restantes": 87
     },
     "DLTR": {
       "proxima_fecha": "2027-03-15",
-      "dias_restantes": 92
+      "dias_restantes": 91
     },
     "D": {
       "proxima_fecha": "2027-02-22",
-      "dias_restantes": 71
+      "dias_restantes": 70
     },
     "DOW": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "DHI": {
       "proxima_fecha": "2027-01-19",
-      "dias_restantes": 37
+      "dias_restantes": 36
     },
     "DTE": {
       "proxima_fecha": "2027-02-16",
-      "dias_restantes": 65
+      "dias_restantes": 64
     },
     "DUK": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "DD": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "EBAY": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "ECHO": {
       "proxima_fecha": "2027-03-01",
-      "dias_restantes": 78
+      "dias_restantes": 77
     },
     "EIX": {
       "proxima_fecha": "2027-02-17",
-      "dias_restantes": 66
+      "dias_restantes": 65
     },
     "EW": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "EMR": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "ETR": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "EOG": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "EQT": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "EFX": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "EQR": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "EL": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "EVRG": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "ES": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "EXE": {
       "proxima_fecha": "2027-02-16",
-      "dias_restantes": 65
+      "dias_restantes": 64
     },
     "EXPD": {
       "proxima_fecha": "2027-02-16",
-      "dias_restantes": 65
+      "dias_restantes": 64
     },
     "EXR": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "XOM": {
       "proxima_fecha": "2027-01-29",
-      "dias_restantes": 47
+      "dias_restantes": 46
     },
     "FAST": {
       "proxima_fecha": "2027-01-19",
-      "dias_restantes": 37
+      "dias_restantes": 36
     },
     "FDXF": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "FIS": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "FITB": {
       "proxima_fecha": "2027-01-19",
-      "dias_restantes": 37
+      "dias_restantes": 36
     },
     "FE": {
       "proxima_fecha": "2027-02-16",
-      "dias_restantes": 65
+      "dias_restantes": 64
     },
     "FISV": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "FLEX": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "F": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "FTNT": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "FTV": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "FOXA": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "FOX": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "BEN": {
       "proxima_fecha": "2027-01-29",
-      "dias_restantes": 47
+      "dias_restantes": 46
     },
     "FCX": {
       "proxima_fecha": "2027-01-21",
-      "dias_restantes": 39
+      "dias_restantes": 38
     },
     "IT": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "GEHC": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "GEN": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "GIS": {
       "proxima_fecha": "2026-12-17",
-      "dias_restantes": 4
+      "dias_restantes": 3
     },
     "GM": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "GPC": {
       "proxima_fecha": "2027-02-16",
-      "dias_restantes": 65
+      "dias_restantes": 64
     },
     "GILD": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "GPN": {
       "proxima_fecha": "2027-02-17",
-      "dias_restantes": 66
+      "dias_restantes": 65
     },
     "GL": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "GDDY": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "HAL": {
       "proxima_fecha": "2027-01-20",
-      "dias_restantes": 38
+      "dias_restantes": 37
     },
     "HIG": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "HAS": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "DOC": {
       "proxima_fecha": "2027-02-01",
-      "dias_restantes": 50
+      "dias_restantes": 49
     },
     "HSY": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "HPE": {
       "proxima_fecha": "2027-03-02",
-      "dias_restantes": 79
+      "dias_restantes": 78
     },
     "HONA": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "HRL": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "HST": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "HPQ": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "HBAN": {
       "proxima_fecha": "2027-01-21",
-      "dias_restantes": 39
+      "dias_restantes": 38
     },
     "INCY": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "IR": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "INTC": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "IBKR": {
       "proxima_fecha": "2027-01-26",
-      "dias_restantes": 44
+      "dias_restantes": 43
     },
     "ICE": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "IFF": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "IP": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "IVZ": {
       "proxima_fecha": "2027-01-26",
-      "dias_restantes": 44
+      "dias_restantes": 43
     },
     "INVH": {
       "proxima_fecha": "2027-02-17",
-      "dias_restantes": 66
+      "dias_restantes": 65
     },
     "IRM": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "JKHY": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "J": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "JCI": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "KVUE": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "KDP": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "KEY": {
       "proxima_fecha": "2027-01-20",
-      "dias_restantes": 38
+      "dias_restantes": 37
     },
     "KMB": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "KIM": {
       "proxima_fecha": "2027-02-05",
-      "dias_restantes": 54
+      "dias_restantes": 53
     },
     "KMI": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "KKR": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "KLAC": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "KHC": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "KR": {
       "proxima_fecha": "2027-03-04",
-      "dias_restantes": 81
+      "dias_restantes": 80
     },
     "LVS": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "LDOS": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "LEN": {
       "proxima_fecha": "2026-12-16",
-      "dias_restantes": 3
+      "dias_restantes": 2
     },
     "LYV": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "L": {
       "proxima_fecha": "2027-02-08",
-      "dias_restantes": 57
+      "dias_restantes": 56
     },
     "LULU": {
       "proxima_fecha": "2027-03-16",
-      "dias_restantes": 93
+      "dias_restantes": 92
     },
     "LYB": {
       "proxima_fecha": "2027-01-29",
-      "dias_restantes": 47
+      "dias_restantes": 46
     },
     "MRSH": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "MAS": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "MKC": {
       "proxima_fecha": "2027-01-21",
-      "dias_restantes": 39
+      "dias_restantes": 38
     },
     "MDT": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "MRK": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "MET": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "MGM": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "MCHP": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "MAA": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "MRNA": {
       "proxima_fecha": "2027-02-12",
-      "dias_restantes": 61
+      "dias_restantes": 60
     },
     "MDLZ": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "MNST": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "NDAQ": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "NTAP": {
       "proxima_fecha": "2027-03-04",
-      "dias_restantes": 81
+      "dias_restantes": 80
     },
     "NFLX": {
       "proxima_fecha": "2027-01-19",
-      "dias_restantes": 37
+      "dias_restantes": 36
     },
     "NEM": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "NEE": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "NKE": {
       "proxima_fecha": "2026-12-17",
-      "dias_restantes": 4
+      "dias_restantes": 3
     },
     "NI": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "NTRS": {
       "proxima_fecha": "2027-01-21",
-      "dias_restantes": 39
+      "dias_restantes": 38
     },
     "NRG": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "ORLY": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "OXY": {
       "proxima_fecha": "2027-02-17",
-      "dias_restantes": 66
+      "dias_restantes": 65
     },
     "OMC": {
       "proxima_fecha": "2027-02-17",
-      "dias_restantes": 66
+      "dias_restantes": 65
     },
     "ON": {
       "proxima_fecha": "2027-02-08",
-      "dias_restantes": 57
+      "dias_restantes": 56
     },
     "OKE": {
       "proxima_fecha": "2027-02-22",
-      "dias_restantes": 71
+      "dias_restantes": 70
     },
     "ORCL": {
       "proxima_fecha": "2026-12-14",
-      "dias_restantes": 1
+      "dias_restantes": 0
     },
     "OTIS": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "PCAR": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "PLTR": {
       "proxima_fecha": "2027-02-01",
-      "dias_restantes": 50
+      "dias_restantes": 49
     },
     "PAYX": {
       "proxima_fecha": "2026-12-22",
-      "dias_restantes": 9
+      "dias_restantes": 8
     },
     "PYPL": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "PNR": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "PEP": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "PFE": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "PCG": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "PM": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "PNW": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "PPG": {
       "proxima_fecha": "2027-01-26",
-      "dias_restantes": 44
+      "dias_restantes": 43
     },
     "PPL": {
       "proxima_fecha": "2027-02-19",
-      "dias_restantes": 68
+      "dias_restantes": 67
     },
     "PFG": {
       "proxima_fecha": "2027-02-08",
-      "dias_restantes": 57
+      "dias_restantes": 56
     },
     "PG": {
       "proxima_fecha": "2027-01-22",
-      "dias_restantes": 40
+      "dias_restantes": 39
     },
     "PLD": {
       "proxima_fecha": "2027-01-21",
-      "dias_restantes": 39
+      "dias_restantes": 38
     },
     "PRU": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "PEG": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "PTC": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "PHM": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "QCOM": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "Q": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "RJF": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "O": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "REG": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "RF": {
       "proxima_fecha": "2027-01-22",
-      "dias_restantes": 40
+      "dias_restantes": 39
     },
     "RVTY": {
       "proxima_fecha": "2027-02-01",
-      "dias_restantes": 50
+      "dias_restantes": 49
     },
     "HOOD": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "ROL": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "CRM": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "SBAC": {
       "proxima_fecha": "2027-03-01",
-      "dias_restantes": 78
+      "dias_restantes": 77
     },
     "SLB": {
       "proxima_fecha": "2027-01-22",
-      "dias_restantes": 40
+      "dias_restantes": 39
     },
     "SRE": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "NOW": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "SWKS": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "SJM": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "SW": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "SOLV": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "SO": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "LUV": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "SWK": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "SBUX": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "STT": {
       "proxima_fecha": "2027-01-15",
-      "dias_restantes": 33
+      "dias_restantes": 32
     },
     "SMCI": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "SYF": {
       "proxima_fecha": "2027-01-26",
-      "dias_restantes": 44
+      "dias_restantes": 43
     },
     "SYY": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "TMUS": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "TROW": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "TPR": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "TGT": {
       "proxima_fecha": "2027-03-03",
-      "dias_restantes": 80
+      "dias_restantes": 79
     },
     "TXT": {
       "proxima_fecha": "2027-01-27",
-      "dias_restantes": 45
+      "dias_restantes": 44
     },
     "TJX": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "TKO": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "TSCO": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "TRMB": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "TFC": {
       "proxima_fecha": "2027-01-20",
-      "dias_restantes": 38
+      "dias_restantes": 37
     },
     "TSN": {
       "proxima_fecha": "2027-02-08",
-      "dias_restantes": 57
+      "dias_restantes": 56
     },
     "USB": {
       "proxima_fecha": "2027-01-15",
-      "dias_restantes": 33
+      "dias_restantes": 32
     },
     "UBER": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "UDR": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "UAL": {
       "proxima_fecha": "2027-01-26",
-      "dias_restantes": 44
+      "dias_restantes": 43
     },
     "UPS": {
       "proxima_fecha": "2027-01-26",
-      "dias_restantes": 44
+      "dias_restantes": 43
     },
     "UHS": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "VTR": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "VLTO": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "VRSK": {
       "proxima_fecha": "2027-02-17",
-      "dias_restantes": 66
+      "dias_restantes": 65
     },
     "VZ": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "VTRS": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "VICI": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "VST": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "WRB": {
       "proxima_fecha": "2027-01-25",
-      "dias_restantes": 43
+      "dias_restantes": 42
     },
     "WMT": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "DIS": {
       "proxima_fecha": "2027-02-01",
-      "dias_restantes": 50
+      "dias_restantes": 49
     },
     "WBD": {
       "proxima_fecha": "2026-11-05",
-      "dias_restantes": -38
+      "dias_restantes": -39
     },
     "WEC": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "WFC": {
       "proxima_fecha": "2027-01-14",
-      "dias_restantes": 32
+      "dias_restantes": 31
     },
     "WY": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "WMB": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "WDAY": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "WYNN": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "XEL": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "XYL": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "YUM": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "ZBH": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "ZTS": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "AOS": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "ARE": {
       "proxima_fecha": "2027-01-25",
-      "dias_restantes": 43
+      "dias_restantes": 42
     },
     "APTV": {
       "proxima_fecha": "2027-02-01",
-      "dias_restantes": 50
+      "dias_restantes": 49
     },
     "BLDR": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "FDS": {
       "proxima_fecha": "2026-12-17",
-      "dias_restantes": 4
+      "dias_restantes": 3
     },
     "FRT": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "HSIC": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "PODD": {
       "proxima_fecha": "2027-02-17",
-      "dias_restantes": 66
+      "dias_restantes": 65
     },
     "TAP": {
       "proxima_fecha": "2027-02-17",
-      "dias_restantes": 66
+      "dias_restantes": 65
     },
     "MOS": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "NWSA": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "NWS": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "NCLH": {
       "proxima_fecha": "2027-03-01",
-      "dias_restantes": 78
+      "dias_restantes": 77
     },
     "PSKY": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "TTD": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "SAN.MC": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "BBVA.MC": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "IBE.MC": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "ITX.MC": {
       "proxima_fecha": "2027-03-10",
-      "dias_restantes": 87
+      "dias_restantes": 86
     },
     "TEF.MC": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "REP.MC": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "AMS.MC": {
       "proxima_fecha": "2027-02-26",
-      "dias_restantes": 75
+      "dias_restantes": 74
     },
     "FER.MC": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "AENA.MC": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "CLNX.MC": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "ELE.MC": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "ENG.MC": {
       "proxima_fecha": "2027-02-16",
-      "dias_restantes": 65
+      "dias_restantes": 64
     },
     "NTGY.MC": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "RED.MC": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "ACS.MC": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "ACX.MC": {
       "proxima_fecha": "2027-02-26",
-      "dias_restantes": 75
+      "dias_restantes": 74
     },
     "MTS.MC": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "CABK.MC": {
       "proxima_fecha": "2027-02-05",
-      "dias_restantes": 54
+      "dias_restantes": 53
     },
     "SAB.MC": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "BKT.MC": {
       "proxima_fecha": "2027-01-21",
-      "dias_restantes": 39
+      "dias_restantes": 38
     },
     "UNI.MC": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "MAP.MC": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "GRF.MC": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "ANA.MC": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "COL.MC": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "MRL.MC": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "LOG.MC": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "IAG.MC": {
       "proxima_fecha": "2027-02-26",
-      "dias_restantes": 75
+      "dias_restantes": 74
     },
     "MEL.MC": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "SCYR.MC": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "ANE.MC": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "SLR.MC": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "FDR.MC": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "PUIG.MC": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "SAP.DE": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "SIE.DE": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "ALV.DE": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "DTE.DE": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "MUV2.DE": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "BAS.DE": {
       "proxima_fecha": "2027-02-26",
-      "dias_restantes": 75
+      "dias_restantes": 74
     },
     "BAYN.DE": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "BMW.DE": {
       "proxima_fecha": "2027-03-11",
-      "dias_restantes": 88
+      "dias_restantes": 87
     },
     "MBG.DE": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "VOW3.DE": {
       "proxima_fecha": "2027-03-09",
-      "dias_restantes": 86
+      "dias_restantes": 85
     },
     "DBK.DE": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "CBK.DE": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "DHL.DE": {
       "proxima_fecha": "2027-03-05",
-      "dias_restantes": 82
+      "dias_restantes": 81
     },
     "RWE.DE": {
       "proxima_fecha": "2027-03-04",
-      "dias_restantes": 81
+      "dias_restantes": 80
     },
     "EOAN.DE": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "IFX.DE": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "ADS.DE": {
       "proxima_fecha": "2027-03-03",
-      "dias_restantes": 80
+      "dias_restantes": 79
     },
     "HEN3.DE": {
       "proxima_fecha": "2027-03-08",
-      "dias_restantes": 85
+      "dias_restantes": 84
     },
     "BEI.DE": {
       "proxima_fecha": "2027-03-01",
-      "dias_restantes": 78
+      "dias_restantes": 77
     },
     "CON.DE": {
       "proxima_fecha": "2027-03-02",
-      "dias_restantes": 79
+      "dias_restantes": 78
     },
     "HEI.DE": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "MRK.DE": {
       "proxima_fecha": "2027-03-04",
-      "dias_restantes": 81
+      "dias_restantes": 80
     },
     "FRE.DE": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "RHM.DE": {
       "proxima_fecha": "2027-03-10",
-      "dias_restantes": 87
+      "dias_restantes": 86
     },
     "ZAL.DE": {
       "proxima_fecha": "2027-03-11",
-      "dias_restantes": 88
+      "dias_restantes": 87
     },
     "SY1.DE": {
       "proxima_fecha": "2027-03-04",
-      "dias_restantes": 81
+      "dias_restantes": 80
     },
     "SHL.DE": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "1COV.DE": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "QIA.DE": {
       "proxima_fecha": "2027-02-03",
-      "dias_restantes": 52
+      "dias_restantes": 51
     },
     "P911.DE": {
       "proxima_fecha": "2027-03-10",
-      "dias_restantes": 87
+      "dias_restantes": 86
     },
     "PAH3.DE": {
       "proxima_fecha": "2027-03-25",
-      "dias_restantes": 102
+      "dias_restantes": 101
     },
     "BNR.DE": {
       "proxima_fecha": "2027-03-10",
-      "dias_restantes": 87
+      "dias_restantes": 86
     },
     "MTX.DE": {
       "proxima_fecha": "2027-02-23",
-      "dias_restantes": 72
+      "dias_restantes": 71
     },
     "HNR1.DE": {
       "proxima_fecha": "2027-03-11",
-      "dias_restantes": 88
+      "dias_restantes": 87
     },
     "ENR.DE": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "TTE.PA": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "SAN.PA": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "BNP.PA": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "ACA.PA": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "GLE.PA": {
       "proxima_fecha": "2027-02-04",
-      "dias_restantes": 53
+      "dias_restantes": 52
     },
     "AI.PA": {
       "proxima_fecha": "2027-02-19",
-      "dias_restantes": 68
+      "dias_restantes": 67
     },
     "SU.PA": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "CAP.PA": {
       "proxima_fecha": "2027-02-16",
-      "dias_restantes": 65
+      "dias_restantes": 64
     },
     "DG.PA": {
       "proxima_fecha": "2027-02-05",
-      "dias_restantes": 54
+      "dias_restantes": 53
     },
     "SGO.PA": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "VIE.PA": {
       "proxima_fecha": "2027-02-17",
-      "dias_restantes": 66
+      "dias_restantes": 65
     },
     "ENGI.PA": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "ORA.PA": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "CA.PA": {
       "proxima_fecha": "2027-02-16",
-      "dias_restantes": 65
+      "dias_restantes": 64
     },
     "ML.PA": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "RNO.PA": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "STLAP.PA": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "SAF.PA": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "HO.PA": {
       "proxima_fecha": "2027-03-02",
-      "dias_restantes": 79
+      "dias_restantes": 78
     },
     "AIR.PA": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "BN.PA": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "RI.PA": {
       "proxima_fecha": "2027-02-18",
-      "dias_restantes": 67
+      "dias_restantes": 66
     },
     "KER.PA": {
       "proxima_fecha": "2027-02-09",
-      "dias_restantes": 58
+      "dias_restantes": 57
     },
     "EL.PA": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "LR.PA": {
       "proxima_fecha": "2027-02-10",
-      "dias_restantes": 59
+      "dias_restantes": 58
     },
     "PUB.PA": {
       "proxima_fecha": "2027-02-02",
-      "dias_restantes": 51
+      "dias_restantes": 50
     },
     "VIV.PA": {
       "proxima_fecha": "2027-03-11",
-      "dias_restantes": 88
+      "dias_restantes": 87
     },
     "TEP.PA": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "EN.PA": {
       "proxima_fecha": "2027-02-25",
-      "dias_restantes": 74
+      "dias_restantes": 73
     },
     "URW.PA": {
       "proxima_fecha": "2027-02-11",
-      "dias_restantes": 60
+      "dias_restantes": 59
     },
     "GTT.PA": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     },
     "EDEN.PA": {
       "proxima_fecha": "2027-03-02",
-      "dias_restantes": 79
+      "dias_restantes": 78
     },
     "ERF.PA": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "ALO.PA": {
       "proxima_fecha": "2027-05-12",
-      "dias_restantes": 150
+      "dias_restantes": 149
     },
     "STMPA.PA": {
       "proxima_fecha": "2027-01-28",
-      "dias_restantes": 46
+      "dias_restantes": 45
     },
     "WLN.PA": {
       "proxima_fecha": "2027-02-24",
-      "dias_restantes": 73
+      "dias_restantes": 72
     }
   }
 }

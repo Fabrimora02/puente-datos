@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-19T21:01:59.772871+00:00",
+  "generado_utc": "2026-12-20T00:34:17.242884+00:00",
   "total_archivos": 2274,
   "fallos": 26,
   "archivos": [
@@ -77,29 +77,29 @@
       "archivo": "BTC-USD_15m.json",
       "ticker": "BTC-USD",
       "intervalo": "15m",
-      "ultima_vela": "2026-12-19T20:45:00+00:00",
-      "n_velas": 468
+      "ultima_vela": "2026-12-20T00:30:00+00:00",
+      "n_velas": 372
     },
     {
       "archivo": "BTC-USD_1h.json",
       "ticker": "BTC-USD",
       "intervalo": "1h",
-      "ultima_vela": "2026-12-19T20:00:00+00:00",
-      "n_velas": 721
+      "ultima_vela": "2026-12-20T00:00:00+00:00",
+      "n_velas": 718
     },
     {
       "archivo": "BTC-USD_1d.json",
       "ticker": "BTC-USD",
       "intervalo": "1d",
-      "ultima_vela": "2026-12-19T00:00:00+00:00",
-      "n_velas": 184
+      "ultima_vela": "2026-12-20T00:00:00+00:00",
+      "n_velas": 183
     },
     {
       "archivo": "BTC-USD_1wk.json",
       "ticker": "BTC-USD",
       "intervalo": "1wk",
       "ultima_vela": "2026-12-14T00:00:00+00:00",
-      "n_velas": 262
+      "n_velas": 261
     },
     {
       "archivo": "BTC-USD_1mo.json",

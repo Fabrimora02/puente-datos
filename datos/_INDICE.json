@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-21T22:31:11.575044+00:00",
+  "generado_utc": "2026-12-22T03:32:17.616422+00:00",
   "total_archivos": 2275,
   "fallos": 25,
   "archivos": [
@@ -77,22 +77,22 @@
       "archivo": "BTC-USD_15m.json",
       "ticker": "BTC-USD",
       "intervalo": "15m",
-      "ultima_vela": "2026-12-21T22:15:00+00:00",
-      "n_velas": 474
+      "ultima_vela": "2026-12-22T03:15:00+00:00",
+      "n_velas": 395
     },
     {
       "archivo": "BTC-USD_1h.json",
       "ticker": "BTC-USD",
       "intervalo": "1h",
-      "ultima_vela": "2026-12-21T22:00:00+00:00",
+      "ultima_vela": "2026-12-22T03:00:00+00:00",
       "n_velas": 721
     },
     {
       "archivo": "BTC-USD_1d.json",
       "ticker": "BTC-USD",
       "intervalo": "1d",
-      "ultima_vela": "2026-12-21T00:00:00+00:00",
-      "n_velas": 184
+      "ultima_vela": "2026-12-22T00:00:00+00:00",
+      "n_velas": 183
     },
     {
       "archivo": "BTC-USD_1wk.json",
@@ -287,15 +287,15 @@
       "archivo": "DX-Y-NYB_15m.json",
       "ticker": "DX-Y.NYB",
       "intervalo": "15m",
-      "ultima_vela": "2026-12-21T17:15:00-05:00",
-      "n_velas": 343
+      "ultima_vela": "2026-12-21T22:15:00-05:00",
+      "n_velas": 357
     },
     {
       "archivo": "DX-Y-NYB_1h.json",
       "ticker": "DX-Y.NYB",
       "intervalo": "1h",
-      "ultima_vela": "2026-12-21T17:00:00-05:00",
-      "n_velas": 468
+      "ultima_vela": "2026-12-21T22:00:00-05:00",
+      "n_velas": 473
     },
     {
       "archivo": "DX-Y-NYB_1d.json",
@@ -322,22 +322,22 @@
       "archivo": "EURUSD-X_15m.json",
       "ticker": "EURUSD=X",
       "intervalo": "15m",
-      "ultima_vela": "2026-12-21T22:15:00+00:00",
-      "n_velas": 468
+      "ultima_vela": "2026-12-22T03:15:00+00:00",
+      "n_velas": 389
     },
     {
       "archivo": "EURUSD-X_1h.json",
       "ticker": "EURUSD=X",
       "intervalo": "1h",
-      "ultima_vela": "2026-12-21T22:00:00+00:00",
-      "n_velas": 499
+      "ultima_vela": "2026-12-22T03:00:00+00:00",
+      "n_velas": 504
     },
     {
       "archivo": "EURUSD-X_1d.json",
       "ticker": "EURUSD=X",
       "intervalo": "1d",
-      "ultima_vela": "2026-12-21T00:00:00+00:00",
-      "n_velas": 131
+      "ultima_vela": "2026-12-22T00:00:00+00:00",
+      "n_velas": 132
     },
     {
       "archivo": "EURUSD-X_1wk.json",
@@ -357,15 +357,15 @@
       "archivo": "GC-F_15m.json",
       "ticker": "GC=F",
       "intervalo": "15m",
-      "ultima_vela": "2026-12-21T16:45:00-05:00",
-      "n_velas": 344
+      "ultima_vela": "2026-12-21T22:15:00-05:00",
+      "n_velas": 362
     },
     {
       "archivo": "GC-F_1h.json",
       "ticker": "GC=F",
       "intervalo": "1h",
-      "ultima_vela": "2026-12-21T16:00:00-05:00",
-      "n_velas": 447
+      "ultima_vela": "2026-12-21T22:00:00-05:00",
+      "n_velas": 452
     },
     {
       "archivo": "GC-F_1d.json",
@@ -392,15 +392,15 @@
       "archivo": "SI-F_15m.json",
       "ticker": "SI=F",
       "intervalo": "15m",
-      "ultima_vela": "2026-12-21T16:45:00-05:00",
-      "n_velas": 344
+      "ultima_vela": "2026-12-21T22:15:00-05:00",
+      "n_velas": 362
     },
     {
       "archivo": "SI-F_1h.json",
       "ticker": "SI=F",
       "intervalo": "1h",
-      "ultima_vela": "2026-12-21T16:00:00-05:00",
-      "n_velas": 447
+      "ultima_vela": "2026-12-21T22:00:00-05:00",
+      "n_velas": 452
     },
     {
       "archivo": "SI-F_1d.json",
@@ -427,15 +427,15 @@
       "archivo": "CL-F_15m.json",
       "ticker": "CL=F",
       "intervalo": "15m",
-      "ultima_vela": "2026-12-21T16:45:00-05:00",
-      "n_velas": 344
+      "ultima_vela": "2026-12-21T22:15:00-05:00",
+      "n_velas": 362
     },
     {
       "archivo": "CL-F_1h.json",
       "ticker": "CL=F",
       "intervalo": "1h",
-      "ultima_vela": "2026-12-21T16:00:00-05:00",
-      "n_velas": 448
+      "ultima_vela": "2026-12-21T22:00:00-05:00",
+      "n_velas": 453
     },
     {
       "archivo": "CL-F_1d.json",
@@ -987,15 +987,15 @@
       "archivo": "NG-F_15m.json",
       "ticker": "NG=F",
       "intervalo": "15m",
-      "ultima_vela": "2026-12-21T16:45:00-05:00",
-      "n_velas": 345
+      "ultima_vela": "2026-12-21T22:15:00-05:00",
+      "n_velas": 363
     },
     {
       "archivo": "NG-F_1h.json",
       "ticker": "NG=F",
       "intervalo": "1h",
-      "ultima_vela": "2026-12-21T16:00:00-05:00",
-      "n_velas": 448
+      "ultima_vela": "2026-12-21T22:00:00-05:00",
+      "n_velas": 453
     },
     {
       "archivo": "NG-F_1d.json",
@@ -9856,8 +9856,8 @@
       "archivo": "STT_1h.json",
       "ticker": "STT",
       "intervalo": "1h",
-      "ultima_vela": "2026-12-21T14:30:00-05:00",
-      "n_velas": 135
+      "ultima_vela": "2026-12-21T15:30:00-05:00",
+      "n_velas": 136
     },
     {
       "archivo": "STT_1d.json",

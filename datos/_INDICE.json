@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2027-01-01T21:41:37.237182+00:00",
+  "generado_utc": "2027-01-02T02:31:37.889310+00:00",
   "total_archivos": 2265,
   "fallos": 35,
   "archivos": [
@@ -77,28 +77,28 @@
       "archivo": "BTC-USD_15m.json",
       "ticker": "BTC-USD",
       "intervalo": "15m",
-      "ultima_vela": "2027-01-01T21:30:00+00:00",
-      "n_velas": 471
+      "ultima_vela": "2027-01-02T02:15:00+00:00",
+      "n_velas": 393
     },
     {
       "archivo": "BTC-USD_1h.json",
       "ticker": "BTC-USD",
       "intervalo": "1h",
-      "ultima_vela": "2027-01-01T21:00:00+00:00",
+      "ultima_vela": "2027-01-02T02:00:00+00:00",
       "n_velas": 745
     },
     {
       "archivo": "BTC-USD_1d.json",
       "ticker": "BTC-USD",
       "intervalo": "1d",
-      "ultima_vela": "2027-01-01T00:00:00+00:00",
-      "n_velas": 185
+      "ultima_vela": "2027-01-02T00:00:00+00:00",
+      "n_velas": 184
     },
     {
       "archivo": "BTC-USD_1wk.json",
       "ticker": "BTC-USD",
       "intervalo": "1wk",
-      "ultima_vela": "2027-01-01T00:00:00+00:00",
+      "ultima_vela": "2027-01-02T00:00:00+00:00",
       "n_velas": 262
     },
     {
@@ -322,22 +322,22 @@
       "archivo": "EURUSD-X_15m.json",
       "ticker": "EURUSD=X",
       "intervalo": "15m",
-      "ultima_vela": "2027-01-01T04:15:00+00:00",
-      "n_velas": 382
+      "ultima_vela": "2027-01-01T22:15:00+00:00",
+      "n_velas": 384
     },
     {
       "archivo": "EURUSD-X_1h.json",
       "ticker": "EURUSD=X",
       "intervalo": "1h",
-      "ultima_vela": "2027-01-01T04:00:00+00:00",
-      "n_velas": 513
+      "ultima_vela": "2027-01-01T22:00:00+00:00",
+      "n_velas": 511
     },
     {
       "archivo": "EURUSD-X_1d.json",
       "ticker": "EURUSD=X",
       "intervalo": "1d",
       "ultima_vela": "2027-01-01T00:00:00+00:00",
-      "n_velas": 132
+      "n_velas": 131
     },
     {
       "archivo": "EURUSD-X_1wk.json",
